@@ -1,6 +1,6 @@
 # Scout (a Yelo prototype)
 
-Built for Farhan's conversation with Alekos at Yelo (joinyelo.com), Nov 2026. Alekos asked for one of:
+Built for a conversation with Alekos at Yelo (joinyelo.com), Nov 2026. Alekos asked for one of:
 a venue/event dashboard, social coordination, or an **AI event discovery agent**. Scout is the third,
 built around Yelo's actual business (read joinyelo.com/partner): Yelo partners with venues, builds a
 night on a quiet weeknight, and fills the room with its riders.
